@@ -45,7 +45,7 @@ Die Web-App-Adresse bleibt dabei gleich. (Bei einer **neuen** Bereitstellung än
 ## 4. GitHub Pages einschalten
 Im Repository `kundendienst-montageberichte` → Settings → Pages → „Deploy from a branch“ → Branch `main`, Ordner `/docs`.
 Die Handy-Seite liegt danach unter
-`https://pdfunterschreiben-admin.github.io/kundendienst-montageberichte/handy/`.
+`https://service-mappe.github.io/montageberichte/handy/`.
 Solange die Änderungen noch nicht in `main` sind, zum Testen den Branch `korrekturen-abzeichnung` wählen.
 
 ## Woran man sieht, dass es klappt

@@ -367,7 +367,7 @@ function mbAblage(ss) {
 // ---------------- Unterschrift per Handy (QR-Code) ----------------
 // Vorbild: „Typenschild per Handy“ der Service-Mappe. Die Handy-Seite liegt auf GitHub Pages (docs/handy in diesem Repository)
 // und schickt das Foto per doPost (Ereignis h_sig, ohne Anmeldung, nur mit gültigem Code). Das Foto liegt nur im Skript-Cache.
-const MB_HANDY_URL = 'https://pdfunterschreiben-admin.github.io/kundendienst-montageberichte/handy/';
+const MB_HANDY_URL = 'https://service-mappe.github.io/montageberichte/handy/';
 const MB_SIG_TTL = 600;      // Sekunden, die der Code gilt
 const MB_SIG_MAX = 90000;    // Zeichen Base64 für das Foto (Cache-Werte dürfen höchstens 100 KB groß sein)
 
